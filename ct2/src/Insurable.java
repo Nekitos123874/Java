@@ -1,0 +1,3 @@
+interface Insurable {
+    double getInsuranceFee();
+}
